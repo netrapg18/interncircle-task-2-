@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="header">
+            <div>
+                <p class="greeting">YOUR PERSONAL WORKSPACE</p>
+                <h1>My Tasks <span>✦</span></h1>
+                <p class="subtitle">Stay organized and get things done.</p>
+            </div>
+            <div class="date" id="currentDate"></div>
+        </header>
+
+      
+        <section class="stats">
+            <article class="stat-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </article>
+
+            <article class="stat-card completed-card">
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </article>
+
+            <article class="stat-card pending-card">
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </article>
+        </section>
+
+       
+        <section class="task-section">
+
+            <h2>Today's Tasks</h2>
+
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    maxlength="120"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+            </form>
+
+            
+            <nav class="filters" aria-label="Filter tasks">
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+                <button class="filter-btn" data-filter="active">
+                    Active
+                </button>
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+            </nav>
+
+            <!-- Task List -->
+            <ul id="taskList" class="task-list"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                ✨ No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+        <footer>
+            Made with ♥ to keep your day organized.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
